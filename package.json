@@ -1,0 +1,23 @@
+{
+  "name": "portfolio-bagas",
+  "version": "1.0.0",
+  "description": "Website portfolio Bagas Zaenal Abdillah",
+  "main": "index.js",
+  "scripts": {
+    "dev": "npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch"
+  },
+  "keywords": [
+    "portfolio",
+    "web",
+    "developer",
+    "bagas"
+  ],
+  "author": "Bagas Zaenal Abdillah",
+  "license": "MIT",
+  "devDependencies": {
+    "tailwindcss": "^4.1.17"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.17"
+  }
+}
